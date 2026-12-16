@@ -2,11 +2,11 @@ const https = require('https');
 const crypto = require('crypto');
 
 // Credentials
-const TUYA_CLIENT_ID = 'REMOVED_SECRET';
-const TUYA_SECRET = 'REMOVED_SECRET';
+const TUYA_CLIENT_ID = process.env.TUYA_CLIENT_ID;
+const TUYA_SECRET = process.env.TUYA_SECRET;
 const TUYA_HOST = 'openapi.tuyaus.com';
 
-const deviceId = 'REMOVED_SECRET';
+const deviceId = process.env.TUYA_DEVICE_ID;
 
 function makeHttpRequest(options, postData = null) {
     return new Promise((resolve, reject) => {
